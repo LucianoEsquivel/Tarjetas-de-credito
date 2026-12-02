@@ -1,28 +1,51 @@
 const baseDatosPromos = [
-    // ==========================================
-    // 1. PAYWAY (3, 6 y 12 Cuotas) - UNIFICADO
-    // ==========================================
+    // ====================================================================================
+    // 1. PAYWAY (3, 6 y 12 Cuotas) - Comafi, Credicoop, Ciudad, Patagonia, Provincia
+    // Supervielle, ICBC, Industrial, Hipotecario, Citibank, Columbia, Nacion
+    // ====================================================================================
     {
         plataforma: "payway",
         cuotas: 3,
-        recargo_porcentaje: 4.56, 
+        recargo_porcentaje: 3.64, 
         recargo_minimo: 0.00      
     },
     {
         plataforma: "payway",
         cuotas: 6,
-        recargo_porcentaje: 7.90, 
+        recargo_porcentaje: 7.01, 
         recargo_minimo: 0.00 
     },
     {
         plataforma: "payway",
         cuotas: 12,
-        recargo_porcentaje: 15.37, 
+        recargo_porcentaje: 13.29, 
+        recargo_minimo: 0.00 
+    },
+
+    // ====================================================================================
+    // 1. PAYWAY2 (3, 6 y 12 Cuotas) - BBVA, Santander, Naranja, Macro
+    // ====================================================================================
+    {
+        plataforma: "payway2",
+        cuotas: 3,
+        recargo_porcentaje: 4.22, 
+        recargo_minimo: 0.00      
+    },
+    {
+        plataforma: "payway2",
+        cuotas: 6,
+        recargo_porcentaje: 8.10, 
+        recargo_minimo: 0.00 
+    },
+    {
+        plataforma: "payway2",
+        cuotas: 12,
+        recargo_porcentaje: 16.38, 
         recargo_minimo: 0.00 
     },
     
     // ==========================================
-    // 2. GETNET (3 y 6 Cuotas)
+    // 2. GETNET (3 y 6 Cuotas) Todos los bancos
     // ==========================================
     {
         plataforma: "getnet",
@@ -34,6 +57,13 @@ const baseDatosPromos = [
         plataforma: "getnet",
         cuotas: 6,
         recargo_porcentaje: 8.40, 
+        recargo_minimo: 0.00 
+    },
+
+    {
+        plataforma: "getnet",
+        cuotas: 12,
+        recargo_porcentaje: 14.95, 
         recargo_minimo: 0.00 
     },
 
@@ -71,9 +101,15 @@ const baseDatosPromos = [
 // ==========================================
 const baseDatosNovedades = [
     {
-        fecha: "19/10/2026",
-        titulo: "NAVE",
-        descripcion: "Rebaja obtenida en NAVE, bajando la tasa al 25% para cobros con tarjetas del Galicia Visa y Master, Amex NO. En función a esto para cobros con tarjetas Galicia Visa y Master volvemos a cobrar con NAVE. Amex no se opera con NAVE.",
+        fecha: "02/12/2026",
+        titulo: "PAYWAY - ACUERDO AL 30% PARA DETERMINADOS BANCOS",
+        descripcion: "Este mes se vuelve a dar de alta el ACUERDO al 30% para determinados bancos. Tener presente que este aplica solo para tarjetas de estos bancos: Comafi, Credicoop, Ciudad, Patagonia, Provincia, Supervielle, ICBC, Industrial, Hipotecario, Citibank, Columbia, Nacion",
+    },
+
+    {
+        fecha: "02/12/2026",
+        titulo: "Conclusion",
+        descripcion: "PAYWAY: cobrar operaciones con tarjetas de los bancos detallados arriba en el ACUERDO. No procesar pagos de tarjetas correspondientes a los bancos de CONVENIO. GETNET: cobrar operaciones  con tarjetas de los bancos BBVA, Santander, Naranja y Macro. NAVE: cobrar operaciones con tarjetas del Galicia. ",
     },
     
 ];
