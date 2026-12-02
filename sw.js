@@ -1,4 +1,4 @@
-const CACHE_NAME = 'simulador-v1.1.25';
+const CACHE_NAME = 'simulador-v1.1.26';
 const ASSETS = [
   './',
   './index.html',
